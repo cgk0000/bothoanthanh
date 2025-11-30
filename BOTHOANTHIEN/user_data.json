@@ -1,0 +1,17 @@
+{
+    "7730389009": {
+        "balance": 40000,
+        "referred_by": null,
+        "is_reward_paid": false
+    },
+    "8124683717": {
+        "balance": 0,
+        "referred_by": 8469752464,
+        "is_reward_paid": true
+    },
+    "8469752464": {
+        "balance": 2000,
+        "referred_by": null,
+        "is_reward_paid": false
+    }
+}
